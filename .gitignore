@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.vscode/
+.env
+venv/
+.venv/
+
+# Android / Gradle
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
